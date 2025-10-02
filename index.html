@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JC Comercial: PSP e PlayStation à Venda</title>
+  <meta name="description" content="JC Comercial: Venda de PlayStation 2, 3, 4, 5 e acessórios em Cacuaco, Funda. Consoles originais, 2 jogos grátis, pagamento por prestação. Ligue: 972-377-817" />
+  <meta property="og:title" content="JC Comercial: PSP e PlayStation à Venda" />
+  <meta property="og:description" content="PlayStation 2, 3, 4, 5 e acessórios. 2 jogos grátis. Pagamento por prestação. Local: Cacuaco, Funda. Tel/WhatsApp: 972-377-817" />
+  <meta property="og:image" content="img/logo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/fuse.js@6.6.2/dist/fuse.basic.min.js"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+<header class="bg-black border-b border-slate-800 sticky top-0 z-50 shadow-sm transition-smooth">
+  <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3 focus:outline-accent" aria-label="Ir para o início">
+      <div class="w-12 h-12 rounded-lg overflow-hidden flex items-center justify-center shadow bg-black">
+        <img src="img/logo.jpg" alt="Logo JC Comercial" class="w-full h-full object-contain" />
+      </div>
+      <div class="hidden sm:block">
+        <h1 class="text-lg font-semibold text-white">JC Comercial</h1>
+        <p class="text-xs text-slate-400">PSP e PlayStation à Venda</p>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-6" aria-label="Navegação principal">
+      <a href="#produtos" class="text-sm text-slate-200 hover:text-accent focus:outline-accent">Produtos</a>
+      <a href="#servicos" class="text-sm text-slate-200 hover:text-accent focus:outline-accent">Serviços</a>
+      <a href="#sobre" class="text-sm text-slate-200 hover:text-accent focus:outline-accent">Sobre</a>
+      <a href="#contactos" class="text-sm text-slate-200 hover:text-accent focus:outline-accent">Contactos</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <button id="cartBtn" class="relative p-2 border border-slate-700 rounded-md bg-black text-white" aria-label="Abrir carrinho">
+        🛒 <span id="cartCount" class="absolute -top-2 -right-2 bg-red-600 text-white rounded-full text-xs w-5 h-5 flex items-center justify-center">0</span>
+      </button>
+      <button id="menuBtn" class="md:hidden p-2 text-white" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div id="mobileMenu" class="md:hidden hidden bg-black border-b border-slate-800 transition-smooth"
+     style="position:fixed; top:0; left:0; width:100vw; z-index:100;">
+  <div class="px-4 py-3 flex flex-col gap-2">
+    <a href="#produtos" class="text-sm text-slate-200 mobile-link focus:outline-accent">Produtos</a>
+    <a href="#servicos" class="text-sm text-slate-200 mobile-link focus:outline-accent">Serviços</a>
+    <a href="#sobre" class="text-sm text-slate-200 mobile-link focus:outline-accent">Sobre</a>
+    <a href="#contactos" class="text-sm text-slate-200 mobile-link focus:outline-accent">Contactos</a>
+  </div>
+</div>
+<main class="max-w-3xl mx-auto px-6 py-8">
+  <!-- HERO -->
+  <section class="mb-10">
+    <div class="flex flex-col-reverse md:flex-row items-center justify-center gap-8">
+      <div class="flex-1 flex flex-col items-center md:items-start text-center md:text-left">
+        <h2 class="text-3xl font-extrabold leading-tight mb-3">
+          JC Comercial: Sua Loja de PlayStation em Cacuaco
+        </h2>
+        <p class="text-slate-700 mb-4">
+          Descubra a melhor experiência em games com consoles originais, atendimento personalizado e condições especiais de pagamento.<br>
+          <strong>Compre seu PlayStation e leve 2 jogos grátis!</strong>
+        </p>
+        <ul class="mb-4 text-base text-slate-800">
+          <li>• Consoles PlayStation 2, 3, 4 e 5 disponíveis</li>
+          <li>• Acessórios originais e suporte especializado</li>
+          <li>• Pagamento facilitado por prestação</li>
+        </ul>
+        <div class="mb-4">
+          <span class="inline-block bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">2 jogos grátis</span>
+          <span class="inline-block bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold ml-2">Pagamento por prestação</span>
+        </div>
+        <div class="flex gap-3 mb-2 justify-center md:justify-start">
+          <a href="tel:972377817" class="px-4 py-2 rounded-md bg-accent text-white font-semibold shadow transition-smooth focus:outline-accent">Ligar: 972-377-817</a>
+          <a href="https://wa.me/244972377817" class="px-4 py-2 rounded-md border border-green-600 text-green-700 focus:outline-accent">WhatsApp</a>
+        </div>
+        <div class="text-slate-600 text-sm">
+          Local: Cacuaco, Funda, antiga fábrica de blocos
+        </div>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <img src="img/logo.jpg" alt="PlayStation em destaque" class="w-72 h-72 object-contain rounded-xl shadow" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Produtos -->
+<!-- ...código anterior... -->
+<section id="produtos" class="mb-12">
+  <h3 class="text-xl font-bold mb-4">Nossos Produtos</h3>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+    <div class="border rounded-lg p-4 bg-white flex flex-col items-center">
+      <img src="img/play2.webp" alt="PlayStation 2" class="w-32 h-32 object-contain mb-2" />
+      <h4 class="font-semibold text-lg">PlayStation 2</h4>
+      <div class="text-accent font-bold text-xl mb-1">35.000,00 kz</div>
+      <div class="text-xs text-slate-600 mb-2">Com 2 jogos grátis</div>
+      <div class="flex gap-2 mt-auto">
+        <button class="px-4 py-2 rounded bg-accent text-white font-semibold btn-add-cart" data-id="ps2" data-nome="PlayStation 2" data-preco="35000">Reservar</button>
+        <button class="px-4 py-2 rounded bg-blue-600 text-white font-semibold btn-add-cart" data-id="ps2" data-nome="PlayStation 2" data-preco="35000">Fazer Pedido</button>
+      </div>
+    </div>
+    <div class="border rounded-lg p-4 bg-white flex flex-col items-center">
+      <img src="img/play3.webp" alt="PlayStation 3" class="w-32 h-32 object-contain mb-2" />
+      <h4 class="font-semibold text-lg">PlayStation 3</h4>
+      <div class="text-accent font-bold text-xl mb-1">70.000,00 kz</div>
+      <div class="text-xs text-slate-600 mb-2">Com 2 jogos grátis</div>
+      <div class="flex gap-2 mt-auto">
+        <button class="px-4 py-2 rounded bg-accent text-white font-semibold btn-add-cart" data-id="ps3" data-nome="PlayStation 3" data-preco="70000">Reservar</button>
+        <button class="px-4 py-2 rounded bg-blue-600 text-white font-semibold btn-add-cart" data-id="ps3" data-nome="PlayStation 3" data-preco="70000">Fazer Pedido</button>
+      </div>
+    </div>
+    <div class="border rounded-lg p-4 bg-white flex flex-col items-center">
+      <img src="img/play4.webp" alt="PlayStation 4" class="w-32 h-32 object-contain mb-2" />
+      <h4 class="font-semibold text-lg">PlayStation 4</h4>
+      <div class="text-accent font-bold text-xl mb-1">100.000,00 kz</div>
+      <div class="text-xs text-slate-600 mb-2">Com 2 jogos grátis</div>
+      <div class="flex gap-2 mt-auto">
+        <button class="px-4 py-2 rounded bg-accent text-white font-semibold btn-add-cart" data-id="ps4" data-nome="PlayStation 4" data-preco="100000">Reservar</button>
+        <button class="px-4 py-2 rounded bg-blue-600 text-white font-semibold btn-add-cart" data-id="ps4" data-nome="PlayStation 4" data-preco="100000">Fazer Pedido</button>
+      </div>
+    </div>
+    <div class="border rounded-lg p-4 bg-white flex flex-col items-center">
+      <img src="img/play 5.webp" alt="PlayStation 5" class="w-32 h-32 object-contain mb-2" />
+      <h4 class="font-semibold text-lg">PlayStation 5</h4>
+      <div class="text-accent font-bold text-xl mb-1">200.000,00 kz</div>
+      <div class="text-xs text-slate-600 mb-2">Com 2 jogos grátis</div>
+      <div class="flex gap-2 mt-auto">
+        <button class="px-4 py-2 rounded bg-accent text-white font-semibold btn-add-cart" data-id="ps5" data-nome="PlayStation 5" data-preco="200000">Reservar</button>
+        <button class="px-4 py-2 rounded bg-blue-600 text-white font-semibold btn-add-cart" data-id="ps5" data-nome="PlayStation 5" data-preco="200000">Fazer Pedido</button>
+      </div>
+    </div>
+  </div>
+  <div class="mt-6 text-center text-slate-700">
+    <b>Aceitamos pagamento por prestação!</b>
+  </div>
+</section>
+<!-- ...código posterior... -->
+  <!-- Serviços -->
+  <div class="bg-white rounded-xl shadow-lg p-8 border border-slate-200 mb-12" style="box-shadow: 0 18px 60px 0 rgba(30,41,59,0.38), 0 4px 16px 0 rgba(99,102,241,0.18);">
+    <section id="servicos"></section>
+      <h3 class="text-xl font-bold mb-4">Serviços</h3>
+      <ul class="list-disc pl-6 text-slate-700 space-y-2">
+        <li>Venda de PlayStation 2, 3, 4, 5 e acessórios originais</li>
+        <li>Direito a 2 jogos grátis em cada compra</li>
+        <li>Pagamento facilitado por prestação</li>
+        <li>Atendimento via telefone e WhatsApp</li>
+        <li>Entrega e demonstração em Cacuaco e região</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- Sobre -->
+  <div class="bg-white rounded-xl shadow-lg p-8 border border-slate-200 mb-12" style="box-shadow: 0 18px 60px 0 rgba(30,41,59,0.38), 0 4px 16px 0 rgba(99,102,241,0.18);">
+    <section id="sobre">
+      <h3 class="text-xl font-bold mb-4">Sobre a JC Comercial</h3>
+      <p class="text-slate-700 mb-2">
+        Somos uma empresa dedicada à venda de PlayStation e acessórios, localizada em Cacuaco, Funda, na antiga fábrica de blocos. Nosso compromisso é oferecer produtos originais, preços justos e atendimento personalizado para todos os clientes.
+      </p>
+      <ul class="list-disc pl-6 text-slate-700">
+        <li>Experiência no mercado de eletrônicos e games</li>
+        <li>Equipe pronta para tirar dúvidas e ajudar na escolha</li>
+        <li>Atendimento transparente e confiável</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- Contactos -->
+  <div class="bg-white rounded-xl shadow-lg p-8 border border-slate-200 mb-12" style="box-shadow: 0 18px 60px 0 rgba(30,41,59,0.38), 0 4px 16px 0 rgba(99,102,241,0.18);">
+    <section id="contactos">
+      <h3 class="text-xl font-bold mb-4">Contactos</h3>
+      <ul class="mb-3 text-slate-700">
+        <li>📞 <b>Telefone:</b> <a href="tel:972377817" class="text-accent">972-377-817</a></li>
+        <li>💬 <b>WhatsApp:</b> <a href="https://wa.me/244972377817" class="text-accent">972-377-817</a></li>
+        <li>📍 <b>Localização:</b> Cacuaco, Funda, antiga fábrica de blocos</li>
+      </ul>
+      <div class="mt-4">
+        <a href="tel:972377817" class="px-4 py-2 rounded-md bg-accent text-white font-semibold shadow transition-smooth focus:outline-accent mr-2">Ligar agora</a>
+        <a href="https://wa.me/244972377817" class="px-4 py-2 rounded-md border border-green-600 text-green-700 focus:outline-accent">WhatsApp</a>
+      </div>
+    </section>
+  </div>
+</main>
+<!-- Carrinho slide-over -->
+
+<!-- Carrinho slide-over -->
+<aside id="cartPanel" class="fixed right-0 top-0 h-full w-96 bg-white border-l translate-x-full transition-transform p-4 z-50 shadow-xl" aria-hidden="true">
+  <div class="flex justify-between items-center mb-4">
+    <h4 class="font-semibold text-lg">Carrinho</h4>
+    <button onclick="toggleCart()" class="text-xl px-2 py-1 rounded hover:bg-slate-100 focus:outline-accent" title="Fechar carrinho" aria-label="Fechar carrinho">✖</button>
+  </div>
+  <div id="cartItems" class="space-y-3 overflow-auto" style="max-height:60vh"></div>
+  <div class="mt-4 border-t pt-4">
+    <div class="flex justify-between items-center mb-2">
+      <div>Total</div>
+      <div id="cartTotal">0 kz</div>
+    </div>
+    <div class="flex gap-3">
+      <button onclick="clearCart();renderCart();" class="flex-1 px-3 py-2 rounded-md border">Limpar</button>
+      <a id="finalizarCompra" href="#" target="_blank" class="flex-1 px-3 py-2 rounded-md bg-green-600 text-white text-center font-semibold">Finalizar Compra</a>
+    </div>
+  </div>
+</aside>
+
+<footer class="footer py-6" style="background: #18181b; color: #fff; border-top: 2px solid #444;">
+  <div class="max-w-3xl mx-auto px-4 text-center">
+    <strong style="font-size:1.25em;">JC Comercial</strong> &copy; 2025<br>
+    <span style="font-size: 0.95em; color: #bbb;">
+      Cacuaco, Funda, antiga fábrica de blocos
+    </span>
+    <div class="mt-3">
+      <a class="btn-social" href="https://wa.me/244972377817" target="_blank" title="WhatsApp" aria-label="WhatsApp">
+        <svg width="22" height="22" fill="#25d366" viewBox="0 0 24 24">
+          <path d="M20.52 3.48A11.93 11.93 0 0012 0C5.37 0 0 5.37 0 12c0 2.12.56 4.18 1.62 5.98L0 24l6.18-1.62A11.93 11.93 0 0012 24c6.63 0 12-5.37 12-12 0-3.19-1.24-6.19-3.48-8.52zM12 22c-1.85 0-3.63-.5-5.18-1.44l-.37-.22-3.67.96.98-3.58-.24-.37A9.93 9.93 0 012 12c0-5.52 4.48-10 10-10s10 4.48 10 10-4.48 10-10 10zm5.2-7.6c-.28-.14-1.65-.81-1.9-.9-.25-.09-.43-.14-.61.14-.18.28-.7.9-.86 1.08-.16.18-.32.2-.6.07-.28-.13-1.18-.43-2.25-1.37-.83-.74-1.39-1.65-1.55-1.93-.16-.28-.02-.43.12-.57.12-.12.28-.32.42-.48.14-.16.18-.28.28-.46.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47-.16-.01-.34-.01-.53-.01-.18 0-.47.07-.72.34-.25.27-.96.94-.96 2.29s.98 2.65 1.12 2.83c.14.18 1.93 2.96 4.7 4.04.66.27 1.18.43 1.58.55.66.21 1.26.18 1.73.11.53-.08 1.65-.67 1.89-1.32.23-.65.23-1.21.16-1.32-.07-.11-.25-.18-.53-.32z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+<style>
+.footer {
+  font-size: 1.08em;
+}
+.btn-social {
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2em;
+  background: transparent;
+  color: #fff;
+  border: 2px solid #6366f1;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s, border-color 0.2s;
+  margin: 0 4px;
+  box-shadow: none;
+}
+.btn-social:hover, .btn-social:focus {
+  background: #6366f1;
+  color: #fff !important;
+  box-shadow: 0 2px 8px #6366f140;
+  border-color: #25d366;
+}
+</style>
+<script src="js/main.js"></script>
+</body>
+</html>
